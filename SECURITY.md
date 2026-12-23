@@ -8,5 +8,5 @@ executes input data. No video or images are handled — only numeric keypoints y
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern rather than opening a public
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/rep-counter/security/advisories/new) for any security concern rather than opening a public
 issue.
