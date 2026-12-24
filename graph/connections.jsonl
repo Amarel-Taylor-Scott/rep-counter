@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/rep-counter", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/README.md#how-it-works", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/README.md#input-format", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/README.md#install", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/README.md#pairs-with-caltrack", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/examples", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/examples/pushups.json", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/rep_counter", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/rep_counter/__init__.py", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/rep_counter/cli.py", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/rep_counter/counter.py", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/rep_counter/features.py", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rep-counter/tests", "to": "github:Amarel-Taylor-Scott/rep-counter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

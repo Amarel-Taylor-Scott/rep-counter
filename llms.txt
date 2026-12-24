@@ -1,0 +1,35 @@
+# rep-counter
+
+> Count calisthenics reps (tempo + range-of-motion) from a stream of pose keypoints; deterministic, model-agnostic. Pure stdlib. Count calisthenics reps, with tempo and range-of-motion, from a stream of pose keypoints.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [How it works](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md#how-it-works): Each rep gets a start/bottom/end frame, its ROM, and (with --fps) its tempo in seconds.
+- [Input format](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md#input-format): A JSON array of frames (or {"frames": [...]}). Each frame maps keypoint names to [x, y] (an optional third confidence value is ignored):
+- [Install](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md#install): (Or copy the rep_counter/ package, no dependencies.)
+- [Pairs with caltrack](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md#pairs-with-caltrack): Use this to get the count, then log it with caltrack:
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/README.md#notes--limits): It counts; it doesn't see. Pose estimation is upstream, bring keypoints from any model.
+
+## Parts
+
+- [rep_counter/__init__.py](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/rep_counter/__init__.py): rep-counter, count calisthenics reps from pose-keypoint signals (pure stdlib). File rep_counter/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/rep_counter/cli.py): rep-counter CLI, count reps from a JSON stream of pose keypoints. File rep_counter/cli.py.
+- [counter.py](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/rep_counter/counter.py): Count repetitions from a 1-D movement signal via hysteresis valley detection. File rep_counter/counter.py.
+- [features.py](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/rep_counter/features.py): Turn a stream of pose keypoints into a 1-D signal to count reps from. File rep_counter/features.py.
+
+## Data and settings
+
+- [pushups.json](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/examples/pushups.json): Data file examples/pushups.json of rep-counter. A list of 144 entries. Fields: nose, left_shoulder, left_elbow, left_wrist.
+
+## Related
+
+- [caltrack](https://github.com/Amarel-Taylor-Scott/caltrack)
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/rep-counter/blob/main/graph/connections.jsonl): what belongs to what
